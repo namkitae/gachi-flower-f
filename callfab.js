@@ -19,10 +19,9 @@
     return false;
   }
   function isFab(a) {
-    if (!a || !isFixed(a)) return false;
+    if (!a || !a.matches || !a.matches('a.fab, .fl > a.c')) return false;
     var r = a.getBoundingClientRect();
-    if (!r.width) return false;
-    return (r.left + r.width / 2) > window.innerWidth * 0.6 && r.top > window.innerHeight * 0.3;
+    return !!r.width && isFixed(a);
   }
   function themeColor(a) {
     var c = getComputedStyle(a).backgroundColor;
