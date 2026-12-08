@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ee5257">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="가치플라워">
+<meta name="format-detection" content="telephone=no">
+<title>가치플라워 - 꽃배달 전문 쇼핑몰 · 전화주문 070-7705-1310</title>
+<meta name="description" content="꽃바구니, 꽃다발, 동양란, 서양란, 관엽화분, 분재, 축하화환, 근조화환, 과일바구니 전국 꽃배달. 축하·근조 3단화환 49,000원부터. 전화주문 070-7705-1310">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="가치플라워">
+<meta property="og:title" content="가치플라워 | 꽃배달 전문 쇼핑몰">
+<meta property="og:description" content="축하·근조 3단화환 49,000원부터. 꽃바구니·꽃다발·난·관엽화분 전국 꽃배달. 전화주문 070-7705-1310">
+<meta property="og:url" content="https://namkitae.github.io/gachi-flower-f/">
+<meta property="og:image" content="https://namkitae.github.io/gachi-flower-f/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="가치플라워 꽃배달 전문 쇼핑몰 - 축하·근조 3단화환 49,000원부터">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="가치플라워 | 꽃배달 전문 쇼핑몰">
+<meta name="twitter:image" content="https://namkitae.github.io/gachi-flower-f/og.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://shop4.flowerbiz.co.kr">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* VOICE: 친근한 동네 꽃집 쇼핑몰. 리본, 순위, 기획전 — 고르는 재미가 있는 진열장.
+   IDEA: 메이크플라워형 분양 꽃몰 — 코랄 레드 메뉴, 3단 메인(아이콘 카테고리·슬라이드·고객센터), 리본 순위, 카테고리 2단 진열.
+   PICTURE: flowerbiz 실제 상품 사진을 파스텔 슬라이드·리본 카드에 진열.
+   COLOUR and TYPE: 흰 바탕, 코랄 레드 #ee5257, 진한 레드 #c9353b, 연분홍 #fff1f1 / Pretendard.
+   LAYOUT: 유틸바 → 헤더(로고·검색·기획전) → 코랄 GNB → 3단 메인 → 이용 안내 리본 → 추천 BEST → HOT 탭 → 카테고리 2단 → 기념일 계산기·경조사어 → 주문방법 → 푸터. */
+html,body{background:#fff}
+:root{--c:#ee5257;--c2:#c9353b;--pk:#fff1f1;--ink:#333;--mute:#888;--line:#e8e8e8;--w:1100px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:14px/1.5 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+svg{flex:none}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 14px}
+:focus-visible{outline:3px solid #2b6fd6;outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">본문 바로가기</a>
+
+<style>
+.util{background:#f5f5f5;border-bottom:1px solid #ebebeb;font-size:12px;color:#777}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:32px}
+.util a,.util button{font-size:12px;color:#777;padding:0 6px}
+.util a:hover,.util button:hover{color:var(--c)}
+.util .r a+a,.util .l>*+*{border-left:1px solid #d5d5d5}
+@media(max-width:760px){.util .r{display:none}.util .wrap{justify-content:center}}
+.hd .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;height:96px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:44px;height:44px;border-radius:12px}
+.logo small{display:block;font-size:11.5px;color:var(--c);font-weight:600;letter-spacing:-.01em}
+.logo b{display:block;font-size:26px;font-weight:900;letter-spacing:-.06em;line-height:1.05;color:#222}
+.logo b em{font-style:normal;color:var(--c)}
+.sch{justify-self:center;display:flex;width:min(100%,360px);border:2px solid var(--c);border-radius:4px;overflow:hidden}
+.sch input{flex:1;border:0;height:38px;padding:0 12px;font:inherit;font-size:16px;outline:0}
+.sch input::placeholder{font-size:13px;color:#aaa}
+.sch button{background:var(--c);color:#fff;font-weight:700;padding:0 16px;display:flex;align-items:center;gap:4px;font-size:13px}
+.sch button svg{width:15px;height:15px}
+.promo{display:flex;align-items:center;gap:10px;padding:6px 12px 6px 6px;border:1px solid #f3d0d1;border-radius:8px;background:#fffafa}
+.promo img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid #f0e0e0}
+.promo b{display:block;color:var(--c2);font-size:13px}
+.promo span{font-size:12px;color:#666}
+@media(max-width:900px){.promo{display:none}.hd .wrap{grid-template-columns:auto 1fr}}
+@media(max-width:600px){.hd .wrap{grid-template-columns:1fr;height:auto;padding-top:12px;padding-bottom:12px;gap:10px;justify-items:center}.sch{width:100%}.logo b{font-size:23px}}
+.gnb{background:var(--c);position:sticky;top:0;z-index:40;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.gnb .wrap{display:flex;height:46px;padding:0}
+.gnb nav{flex:1;display:flex;overflow-x:auto;scrollbar-width:none}
+.gnb nav::-webkit-scrollbar{display:none}
+.gnb nav a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;padding:0 12px;color:#fff;font-weight:600;font-size:14px;white-space:nowrap;position:relative}
+.gnb nav a+a::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:1px;background:rgba(255,255,255,.35)}
+.gnb nav a:hover,.gnb nav a[aria-current]{background:var(--c2)}
+.gnb .all{background:#5a2a2c;color:#fff;font-weight:700;padding:0 18px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+@media(max-width:760px){.gnb .all{display:none}.gnb .wrap{height:44px}.gnb nav a{font-size:13.5px}}
+.mega{position:absolute;left:0;right:0;top:46px;background:#fff;border-bottom:3px solid var(--c);box-shadow:0 10px 24px rgba(0,0,0,.12);display:none}
+.mega.on{display:block}
+.mega .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:20px;padding-bottom:22px}
+.mega h4{margin:0 0 8px;font-size:13px;color:var(--c2)}
+.mega a{display:block;padding:4px 0;font-size:13.5px;color:#555}
+.mega a:hover{color:var(--c)}
+</style>
+<div class="util"><div class="wrap">
+  <div class="l"><button type="button" id="favBtn">즐겨찾기</button><button type="button" data-install>바탕화면 설치</button></div>
+  <div class="r"><a href="#guide">주문방법</a><a href="#anniv">기념일 계산</a><a href="#helper">경조사어 도우미</a><a href="#foot">고객센터</a></div>
+</div></div>
+<header class="hd" id="top"><div class="wrap">
+  <a class="logo" href="#" data-home aria-label="가치플라워 홈"><img src="icon-192.png" alt="" width="44" height="44"><span><small>마음을 꽃으로 전합니다</small><b><em>가치</em>플라워</b></span></a>
+  <form class="sch" id="schForm" role="search"><label class="sr" for="q">상품 검색</label><input id="q" type="search" placeholder="찾으시는 상품을 입력해주세요" autocomplete="off"><button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>검색</button></form>
+  <a class="promo" href="#c-celeb" id="promo"></a>
+</div></header>
+<div class="gnb"><div class="wrap" style="position:relative">
+  <nav id="gnb" aria-label="상품 카테고리"></nav>
+  <button type="button" class="all" id="allBtn" aria-expanded="false" aria-controls="mega">전체보기 ▼</button>
+  <div class="mega" id="mega"><div class="wrap" id="megaIn"></div></div>
+</div></div>
+
+<main id="main">
+<div id="home">
+<style>
+.m3{display:grid;grid-template-columns:230px minmax(0,1fr) 230px;gap:14px;margin-top:16px}
+.icats{border:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr)}
+.ic{display:flex;flex-direction:column;align-items:center;padding:10px 2px 8px;font-size:12px;color:#555;border-right:1px solid #f1f1f1;border-bottom:1px solid #f1f1f1}
+.ic:nth-child(3n){border-right:0}
+.ic img{width:48px;height:48px;border-radius:50%;object-fit:cover;margin-bottom:5px;background:#fff}
+.ic:hover{color:var(--c)}
+.side3{margin-top:10px;border:1px solid var(--line)}
+.side3 a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #f1f1f1}
+.side3 a:last-child{border:0}
+.side3 i{width:30px;height:30px;border-radius:8px;background:var(--pk);color:var(--c);display:grid;place-items:center;flex:none}
+.side3 i svg{width:17px;height:17px}
+.side3 b{display:block;font-size:13px}
+.side3 small{display:block;font-size:11.5px;color:var(--mute)}
+.side3 em{font-style:normal;margin-left:auto;font-size:11px;color:#fff;background:#bbb;border-radius:3px;padding:1px 6px}
+.sld{position:relative;overflow:hidden;border:1px solid var(--line)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%}
+.slides::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:300px;padding:0 26px 0 46px}
+.sl em{font-family:Georgia,serif;font-style:italic;color:var(--c);font-size:15px}
+.sl h2{margin:6px 0 8px;font-size:30px;font-weight:800;letter-spacing:-.05em;line-height:1.2;color:#333}
+.sl p{margin:0 0 16px;color:#666;font-size:14px}
+.sl .go{display:inline-block;background:var(--c);color:#fff;padding:9px 16px;border-radius:20px;font-weight:700;font-size:13px}
+.sl .pics{display:flex;justify-content:center;align-items:flex-end;gap:8px}
+.sl .pics img{width:min(48%,170px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;background:#fff;box-shadow:0 10px 24px rgba(120,30,40,.15);border:5px solid #fff}
+.sl .pics img:nth-child(2){transform:translateY(-22px)}
+.sl1{background:linear-gradient(120deg,#fff0f2,#ffe0e5)}.sl2{background:linear-gradient(120deg,#f2f6ef,#e3eedc)}.sl3{background:linear-gradient(120deg,#fff7e8,#ffeacb)}.sl4{background:linear-gradient(120deg,#f3f3f3,#e5e6e8)}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:48px;background:rgba(0,0,0,.18);color:#fff;font-size:22px;display:grid;place-items:center;z-index:2}
+.arr.p{left:0}.arr.n{right:0}
+.dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px;z-index:2}
+.dots button{width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.18)}
+.dots button[aria-current]{background:var(--c)}
+.benefit{margin-top:10px;border:1px solid #f0c9cb;background:linear-gradient(90deg,#f05a5f,#e8454b);color:#fff;display:grid;grid-template-columns:120px repeat(3,1fr);align-items:stretch;position:relative}
+.benefit .t{display:grid;place-items:center;text-align:center;font-weight:800;font-size:16px;line-height:1.25;background:#c9353b;position:relative}
+.benefit .t::after{content:"";position:absolute;right:-12px;top:50%;transform:translateY(-50%);border:12px solid transparent;border-left-color:#c9353b;border-right:0}
+.benefit a,.benefit button{display:flex;flex-direction:column;justify-content:center;padding:10px 12px 10px 22px;text-align:left;font-size:12.5px;color:#fff;border-left:1px dashed rgba(255,255,255,.4)}
+.benefit b{font-size:14px}
+.cs{border:1px solid var(--line);padding:14px}
+.cs small{display:block;font-size:12px;color:var(--mute)}
+.cs b{display:block;color:var(--c2);font-size:24px;font-weight:900;letter-spacing:-.02em;margin:2px 0}
+.cs span{font-size:12.5px;color:#666}
+.cs .bt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.cs .bt a,.cs .bt button{text-align:center;padding:8px 0;border:1px solid #ddd;border-radius:4px;font-size:12.5px;font-weight:600;background:#fff}
+.cs .bt a.r{background:var(--c);border-color:var(--c);color:#fff}
+.hot{margin-top:10px;border:1px solid var(--line);padding:12px;position:relative}
+.hot h3{margin:0 0 8px;font-size:13px;color:var(--c2);display:flex;justify-content:space-between}
+.hot h3 span{color:#bbb;font-weight:400;letter-spacing:2px}
+.hot .pd .im{aspect-ratio:1}
+@media(max-width:1000px){.m3{grid-template-columns:200px minmax(0,1fr)}.m3>aside.r{display:none}}
+@media(max-width:760px){.m3{grid-template-columns:1fr}.m3>aside.l{order:2}.icats{grid-template-columns:repeat(5,1fr)}.ic:nth-child(3n){border-right:1px solid #f1f1f1}.side3{display:none}
+ .sl{grid-template-columns:1fr;padding:22px 20px 36px;min-height:0;text-align:center}.sl .pics{margin-top:14px}.sl h2{font-size:24px}
+ .benefit{grid-template-columns:1fr 1fr 1fr}.benefit .t{display:none}.benefit a,.benefit button{padding:10px 8px;font-size:11.5px;border-left:0;border-right:1px dashed rgba(255,255,255,.4)}.benefit b{font-size:12.5px}}
+@media(max-width:420px){.icats{grid-template-columns:repeat(3,1fr)}.ic:nth-child(3n){border-right:0}}
+</style>
+<div class="wrap m3">
+  <aside class="l" aria-label="카테고리 바로가기">
+    <div class="icats" id="icats"></div>
+    <div class="side3">
+      <a href="#anniv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span><b>기념일 계산</b><small>기념일은 미리미리 계산하자!</small></span><em>go</em></a>
+      <a href="#helper"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></i><span><b>경조사어 도우미</b><small>리본 문구를 눌러서 복사</small></span><em>go</em></a>
+      <a href="#guide"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></i><span><b>주문 방법</b><small>상품 고르고 주문서만 쓰면 끝</small></span><em>go</em></a>
+    </div>
+  </aside>
+  <div>
+    <section class="sld" aria-roledescription="carousel" aria-label="메인 배너">
+      <div class="slides" id="slides"></div>
+      <button type="button" class="arr p" id="slP" aria-label="이전 배너">‹</button><button type="button" class="arr n" id="slN" aria-label="다음 배너">›</button>
+      <div class="dots" id="dots"></div>
+    </section>
+    <div class="benefit" role="group" aria-label="이용 안내">
+      <div class="t">이용<br>안내!!</div>
+      <a href="tel:07077051310"><b>전화주문</b>070-7705-1310</a>
+      <button type="button" data-install><b>바탕화면 설치</b>다음 주문은 한 번에</button>
+      <a href="#helper"><b>리본 문구</b>눌러서 바로 복사</a>
+    </div>
+  </div>
+  <aside class="r" aria-label="고객센터">
+    <div class="cs"><small>고객센터 / 전화 주문</small><a href="tel:07077051310"><b>070-7705-1310</b></a><span>전국 꽃배달 · 전화로도 주문 가능</span>
+      <div class="bt"><a class="r" href="tel:07077051310">전화주문</a><button type="button" data-install>바탕화면 설치</button></div></div>
+    <div class="hot"><h3>Hot item <span id="hotNum">1234</span></h3><div id="hot"></div></div>
+  </aside>
+</div>
+
+<style>
+.sec{margin-top:46px}
+.pd{display:block;cursor:pointer;text-align:center}
+.pd .im{position:relative;aspect-ratio:1;overflow:hidden;background:#fff;border:1px solid #f0f0f0}
+.pd .im img{width:100%;height:100%;object-fit:contain;transition:transform .35s}
+.pd:hover .im img{transform:scale(1.05)}
+.pd .nm{margin-top:8px;font-size:13.5px;font-weight:600;color:#333;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.pd .op{margin-top:2px;font-size:12px;color:#aaa;text-decoration:line-through}
+.pd .pr{display:inline-flex;align-items:center;gap:5px;margin-top:2px;font-weight:800;font-size:15px;color:var(--c2)}
+.pd .pr i{font-style:normal;font-size:10.5px;color:#fff;background:var(--c);border-radius:50%;width:18px;height:18px;display:grid;place-items:center}
+.pd .cd{font-size:11px;color:#bbb;margin-top:2px}
+.best{display:grid;grid-template-columns:repeat(2,1fr) 150px repeat(2,1fr);gap:16px;border:1px solid var(--line);padding:0 16px 18px}
+.bst{position:relative;padding-top:42px}
+.rb{position:absolute;top:0;left:50%;transform:translateX(-50%);width:34px;height:42px;background:var(--c);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);z-index:1}
+.rb small{position:absolute;top:3px;font-size:8.5px;font-weight:700;letter-spacing:.05em}
+.rb span{margin-top:8px}
+.stand{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:0}
+.stand .ban{background:var(--c);color:#fff;text-align:center;width:100%;padding:16px 8px 22px;clip-path:polygon(0 0,100% 0,100% 100%,50% 88%,0 100%)}
+.stand .ban em{font-family:Georgia,serif;font-style:italic;font-size:20px;display:block}
+.stand .ban small{font-size:11.5px;opacity:.9}
+.stand .pole{width:6px;flex:1;background:linear-gradient(90deg,#ddd,#fff,#ddd);min-height:120px}
+.stand .foot{width:70px;height:10px;border-radius:50%;background:#ddd}
+@media(max-width:860px){.best{grid-template-columns:repeat(2,1fr)}.stand{display:none}}
+.st{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid #444}
+.st h2{margin:0;font-size:19px;font-weight:800;color:#222}
+.st h2 em{font-style:normal;color:var(--c)}
+.st p{margin:0;font-size:12.5px;color:var(--mute)}
+.htabs{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-bottom:0}
+.htabs button{flex:1 0 auto;padding:10px 8px;font-size:13px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fafafa;color:#666}
+.htabs button[aria-selected=true]{background:#fff;color:var(--c);font-weight:700;border-bottom-color:#fff;box-shadow:inset 0 3px 0 var(--c)}
+.hgrid{border:1px solid var(--line);border-top:0;padding:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:760px){.hgrid{grid-template-columns:repeat(2,1fr);padding:12px;gap:14px}.htabs{flex-wrap:nowrap;overflow-x:auto}.htabs button{flex:none}}
+.blk2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.blk{border-top:2px solid var(--c);padding-top:12px}
+.blk .bh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px;gap:8px}
+.blk .bh h3{margin:0;font-size:17px;font-weight:800}
+.blk .bh p{margin:2px 0 0;font-size:12px;color:var(--mute)}
+.blk .bh a{font-size:12px;color:#999;white-space:nowrap}
+.blk .bb{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feat{border:1px solid #f3d3d4;background:var(--pk);padding:12px;display:flex;flex-direction:column;cursor:pointer}
+.feat .im{aspect-ratio:1;background:#fff;overflow:hidden}
+.feat .im img{width:100%;height:100%;object-fit:contain}
+.feat b{margin-top:10px;font-size:15px}
+.feat small{color:#777;font-size:12px;margin-top:2px}
+.feat .op{color:#aaa;text-decoration:line-through;font-size:12px;margin-top:6px}
+.feat .pr{color:var(--c2);font-weight:900;font-size:18px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini .pd .nm{font-size:12.5px}.mini .pd .pr{font-size:13.5px}
+@media(max-width:860px){.blk2{grid-template-columns:1fr}}
+@media(max-width:420px){.blk .bb{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" aria-labelledby="bestT">
+  <div class="st"><h2 id="bestT"><em>추천</em> BEST</h2><p>가치플라워가 골라 드리는 추천 상품이에요.</p></div>
+  <div class="best" id="best"></div>
+</section>
+<section class="wrap sec" aria-labelledby="hotT">
+  <div class="st"><h2 id="hotT"><em>HOT</em> ITEM</h2><p>카테고리별 인기 가격대 상품</p></div>
+  <div class="htabs" role="tablist" id="htabs"></div>
+  <div class="hgrid" id="hgrid" role="tabpanel"></div>
+</section>
+<section class="wrap sec" aria-label="카테고리별 상품"><div class="blk2" id="blocks"></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1.25fr;gap:20px}
+.box{border:1px solid var(--line);padding:18px}
+.box h2{margin:0 0 4px;font-size:18px;font-weight:800}
+.box h2 em{font-style:normal;color:var(--c)}
+.box>p{margin:0 0 12px;color:var(--mute);font-size:12.5px}
+.an form{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.an input{height:38px;border:1px solid #ccc;border-radius:4px;padding:0 10px;font:inherit;font-size:16px}
+.an select{height:38px;border:1px solid #ccc;border-radius:4px;padding:0 8px;font:inherit;font-size:15px;background:#fff}
+.an ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.an li{background:#fafafa;border:1px solid #f0f0f0;border-radius:4px;padding:8px 10px;display:flex;justify-content:space-between;gap:6px;font-size:13px}
+.an li b{color:#333}.an li span{color:var(--mute);white-space:nowrap}
+.an li.soon{border-color:#f3c3c5;background:var(--pk)}.an li.soon span{color:var(--c2);font-weight:700}
+.an li.past{opacity:.5}
+.htab{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
+.htab button{padding:6px 11px;border:1px solid #ddd;border-radius:20px;font-size:12.5px;background:#fff}
+.htab button[aria-selected=true]{background:var(--c);border-color:var(--c);color:#fff}
+.hbody{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ph{border:1px solid var(--line);border-radius:4px;padding:9px 10px;text-align:left;background:#fff;display:block;height:auto;line-height:1.35}
+.ph:hover{border-color:var(--c)}
+.ph b{display:block;font-size:15px}
+.ph small{display:block;color:var(--mute);font-size:11.5px}
+@media(max-width:860px){.two{grid-template-columns:1fr}.hbody{grid-template-columns:1fr 1fr}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line)}
+.stp{padding:18px;border-right:1px solid var(--line);position:relative}
+.stp:last-child{border:0}
+.stp i{font-style:normal;color:var(--c);font-weight:800;font-size:12px}
+.stp b{display:block;font-size:15px;margin:4px 0}
+.stp p{margin:0;color:#666;font-size:13px}
+@media(max-width:760px){.steps{grid-template-columns:1fr 1fr}.stp:nth-child(2){border-right:0}.stp:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<section class="wrap sec two">
+  <div class="box an" id="anniv"><h2><em>기념일</em> 계산</h2><p>기념일은 미리미리 계산하자! 날짜를 넣으면 다가오는 기념일을 알려드려요.</p>
+    <form id="anForm"><label class="sr" for="anDate">기준 날짜</label><input type="date" id="anDate" required><label class="sr" for="anType">기념일 종류</label><select id="anType"><option value="love">사귄 날</option><option value="wed">결혼한 날</option><option value="baby">태어난 날(아기)</option></select></form>
+    <ul id="anList"></ul></div>
+  <div class="box" id="helper"><h2><em>경조사어</em> 도우미</h2><p>리본에 쓸 문구를 누르면 복사돼요. 주문서 리본 문구 칸에 붙여 넣으세요.</p>
+    <div class="htab" role="tablist" id="htab"></div><div class="hbody" id="hbody"></div></div>
+</section>
+<section class="wrap sec" id="guide" aria-labelledby="gT">
+  <div class="st"><h2 id="gT"><em>주문</em> 방법</h2><p>상품 고르고 주문서만 쓰면 꽃은 저희가 전해 드려요.</p></div>
+  <div class="steps">
+    <div class="stp"><i>STEP 1</i><b>상품 고르기</b><p>카테고리·추천·검색으로 보낼 꽃을 고르세요.</p></div>
+    <div class="stp"><i>STEP 2</i><b>바로구매 누르기</b><p>제휴 꽃배달 쇼핑몰(flowerbiz) 상세페이지가 열려요.</p></div>
+    <div class="stp"><i>STEP 3</i><b>주문서 작성·결제</b><p>받는 분, 배송 일시, 리본 문구를 적고 결제하세요.</p></div>
+    <div class="stp"><i>STEP 4</i><b>전국 배송</b><p>배송 가능 지역·시간과 추가 배송비는 상세페이지에서 확인하세요.</p></div>
+  </div>
+</section>
+</div><!-- /#home -->
+
+<style>
+.list{padding:22px 0 10px}
+.crumb{font-size:12px;color:var(--mute)}
+.crumb a:hover{color:var(--c)}
+.lh{margin:10px 0 14px;padding-bottom:10px;border-bottom:2px solid #444;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.lh h1{margin:0;font-size:24px;font-weight:800}
+.lh p{margin:2px 0 0;color:var(--mute);font-size:13px}
+.subc{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.subc a{padding:6px 12px;border:1px solid #ddd;border-radius:3px;font-size:12.5px;background:#fff}
+.subc a[aria-current]{background:var(--c);border-color:var(--c);color:#fff}
+.lbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:13px;flex-wrap:wrap;gap:8px}
+.lbar b{color:var(--c2)}
+.srt{display:flex;border:1px solid #ddd}
+.srt button{padding:6px 12px;font-size:12.5px;color:#777;border-right:1px solid #ddd}
+.srt button:last-child{border:0}
+.srt button[aria-pressed=true]{background:#555;color:#fff}
+.lgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 16px}
+@media(max-width:760px){.lgrid{grid-template-columns:repeat(2,1fr);gap:18px 10px}}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--mute)}
+.empty b{display:block;color:#333;font-size:17px;margin-bottom:6px}
+</style>
+<section class="list" id="list" hidden><div class="wrap">
+  <div class="crumb"><a href="#" data-home>홈</a> &gt; <span id="lCrumb"></span></div>
+  <div class="lh"><div><h1 id="lTitle"></h1><p id="lSub"></p></div></div>
+  <div class="subc" id="subc"></div>
+  <div class="lbar"><span>▶ 총 <b id="lCount">0</b>개의 상품이 있습니다.</span><div class="srt" id="srt"><button type="button" data-s="rec" aria-pressed="true">추천순</button><button type="button" data-s="name" aria-pressed="false">상품명</button><button type="button" data-s="low" aria-pressed="false">가격 낮은순</button><button type="button" data-s="high" aria-pressed="false">가격 높은순</button></div></div>
+  <div class="lgrid" id="lGrid"></div>
+</div></section>
+</main>
+
+<style>
+.ft{margin-top:56px;border-top:1px solid var(--line);background:#f7f7f7;font-size:12.5px;color:#777;padding-bottom:34px}
+.flinks{background:#fff;border-bottom:1px solid var(--line)}
+.flinks .wrap{display:flex;flex-wrap:wrap;gap:4px 16px;padding-top:13px;padding-bottom:13px;color:#555;font-weight:600}
+.flinks a:hover{color:var(--c)}
+.fin{display:grid;grid-template-columns:1fr 1.5fr 1.1fr;gap:26px;padding-top:26px}
+.fin h3{margin:0;color:#333;font-size:14px}
+.fcs b{display:block;color:var(--c2);font-size:24px;font-weight:900;margin:5px 0 2px}
+.fco p{margin:8px 0 0;line-height:1.7}
+.fco .nm{color:#333;font-weight:800}
+.fco small{display:block;margin-top:12px;color:#aaa;font-size:11.5px}
+.fbn a.bn{display:block;margin-top:10px;max-width:340px;border-radius:8px;overflow:hidden;box-shadow:0 6px 16px rgba(238,82,87,.18)}
+.fbn img{width:100%;height:auto}
+.fbn p{margin:10px 0 0}
+.fbn p b{color:#333;font-size:17px;font-weight:800}
+@media(max-width:1000px) and (min-width:761px){.fin{grid-template-columns:1fr 1fr}.fbn{grid-column:1/-1}}
+@media(max-width:760px){.fin{grid-template-columns:1fr}.ft{padding-bottom:calc(40px + env(safe-area-inset-bottom))}}
+</style>
+<footer class="ft" id="foot">
+  <div class="flinks"><div class="wrap"><a href="#guide">주문방법</a><a href="#anniv">기념일 계산</a><a href="#helper">경조사어 도우미</a><a href="#" data-install>바탕화면에 설치</a><a href="https://leadgeny.kr/lpo.php?seq=4d7a6b7a4d6a4d33" target="_blank" rel="noopener">꽃 쇼핑몰 분양 안내</a></div></div>
+  <div class="wrap fin">
+    <div class="fcs"><h3>고객센터 · 전화주문</h3><a href="tel:07077051310"><b>070-7705-1310</b></a><span>전화로도 주문하실 수 있어요.</span></div>
+    <div class="fco"><h3>운영 안내</h3>
+      <p><span class="nm">(주)라이브퍼널</span><br>가치플라워는 쇼핑몰만 제공하고 모든 주문·결제는 제휴 꽃배달 쇼핑몰(flowerbiz) 상세페이지에서 안전하게 진행됩니다.</p>
+      <small>상품 이미지와 가격은 제휴 쇼핑몰 기준이며, 상세페이지의 가격·옵션·배송 가능 지역이 우선합니다.<br>© (주)라이브퍼널 가치플라워. All rights reserved.</small>
+    </div>
+    <div class="fbn"><h3>꽃 쇼핑몰 분양 안내</h3>
+      <a class="bn" href="https://leadgeny.kr/lpo.php?seq=4d7a6b7a4d6a4d33" target="_blank" rel="noopener"><img src="helper-banner.webp" alt="꽃배달 쇼핑몰 도우미 가치플라워 - 20만원으로 도메인 포함 꽃 쇼핑몰 평생 소유, 분양 안내 보기" width="1200" height="300" loading="lazy"></a>
+      <p>분양 고객센터 <a href="tel:01058308245"><b>010-5830-8245</b></a></p>
+    </div>
+  </div>
+</footer>
+
+<style>
+.quick{position:fixed;top:190px;right:max(10px,calc(50% - 650px));width:84px;z-index:45;background:#fff;border:1px solid #ddd;text-align:center;font-size:11.5px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.quick h4{margin:0;background:var(--c);color:#fff;font-size:11px;padding:6px 0;letter-spacing:.05em}
+.quick .rv{padding:6px;display:grid;gap:6px}
+.quick .rv a{display:block;aspect-ratio:1;border:1px solid #eee;background:#fff}
+.quick .rv a img{width:100%;height:100%;object-fit:contain}
+.quick .rv p{margin:4px 0;color:#aaa;font-size:11px}
+.quick .qa{display:block;padding:8px 0;border-top:1px solid #eee;color:#555}
+.quick .qa:hover{color:var(--c)}
+.fl{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));display:none;flex-direction:column;gap:10px;z-index:50}
+.fl a,.fl button{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #ddd;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.fl svg{width:21px;height:21px}
+.fl .c{background:var(--c);border-color:var(--c);color:#fff;width:58px;height:58px;animation:ring 1.8s ease-out infinite}
+.fl .c svg{width:26px;height:26px}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(238,82,87,.55),0 6px 16px rgba(0,0,0,.2)}70%{box-shadow:0 0 0 15px rgba(238,82,87,0),0 6px 16px rgba(0,0,0,.2)}100%{box-shadow:0 0 0 0 rgba(238,82,87,0),0 6px 16px rgba(0,0,0,.2)}}
+.fl .t{align-self:center}
+@media(max-width:1260px){.quick{display:none}.fl{display:flex}.fl .c{display:none}}
+@media(max-width:760px){.fl .c{display:grid}}
+</style>
+<aside class="quick" aria-label="퀵메뉴"><h4>QUICK MENU</h4><div class="rv" id="recent"></div><a class="qa" href="tel:07077051310">전화주문</a><a class="qa" href="#" data-install>바탕화면<br>설치</a><a class="qa" href="#top" id="qTop">TOP ▲</a></aside>
+<div class="fl">
+  <a class="c" href="tel:07077051310" aria-label="전화주문 070-7705-1310"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <button type="button" class="t" id="toTop" aria-label="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</div>
+
+<style>
+.dim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:none}
+.dim.on{display:block}
+.qv{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(860px,94vw);max-height:92vh;overflow:auto;background:#fff;z-index:101;display:none;border-top:4px solid var(--c)}
+.qv.on{display:block}
+.qvh{padding:14px 20px;border-bottom:1px solid var(--line);font-size:17px;font-weight:800}
+.qvi{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:20px}
+.qvi .im{border:1px solid var(--line)}
+.qvi .im img{width:100%;aspect-ratio:1;object-fit:contain}
+.qvb h3{margin:0 0 4px;font-size:20px;letter-spacing:-.03em}
+.qvb .no{font-size:12px;color:var(--mute);margin-bottom:12px}
+.qvb table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:12px}
+.qvb th,.qvb td{border-top:1px solid #eee;border-bottom:1px solid #eee;padding:9px 8px;text-align:center}
+.qvb th{background:#fafafa;color:#666;font-weight:600}
+.qvb td.p{color:var(--c2);font-weight:800;font-size:15px}
+.qvb td s{color:#aaa}
+.qvb .nt{background:#fafafa;border:1px solid #eee;padding:10px 12px;font-size:12.5px;color:#666;margin-bottom:14px}
+.qvb .nt li{margin:3px 0}
+.qvb .bt{display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
+.qvb .bt a{height:48px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.qvb .bt .o{background:var(--c);color:#fff}
+.qvb .bt .c{background:#666;color:#fff}
+.qvx{position:absolute;right:6px;top:6px;width:40px;height:40px;display:grid;place-items:center;font-size:22px;color:#888}
+@media(max-width:640px){.qvi{grid-template-columns:1fr;padding:14px}}
+.toast{position:fixed;left:50%;bottom:calc(36px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#222;color:#fff;padding:11px 16px;border-radius:6px;font-size:13.5px;z-index:130;opacity:0;pointer-events:none;transition:opacity .3s;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+</style>
+<div class="dim" id="dim"></div>
+<div class="qv" id="qv" role="dialog" aria-modal="true" aria-labelledby="qvT"><div class="qvh">제품상세</div><button type="button" class="qvx" id="qvX" aria-label="닫기">×</button><div id="qvBody"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const CATS=[{"key":"celeb","id":"10F94A","name":"축하화환","sub":"축하의 마음을 전하세요","en":"CONGRATULATION","use":"개업·승진·결혼식","items":[["41143","146166/b61815281f788b014b22ff0fa8a0f2d6.png","d-0001kb","축하3단",49000,100000,"",""],["41144","147272/e656caa707b6084f4b83c08b745c5236.png","d-0002kb","축하3단화환",59000,110000,"",""],["39123","138622/7bd729e14ce0dacc78a4865205d6a3a9.png","d-0098","축하3단[대]",130000,150000,"",""],["39093","138532/4da4344c1c190ab695fb4d65e0d7a9c7.png","d-0069","축하화환[고급]",140000,160000,"",""],["39122","138619/24bfef5d26a00502d5c805e9ffc1a232.png","d-0097","축하3단화환[특대]",150000,170000,"",""],["39096","138541/22378a01f45317ebc3cf0d213701fd1d.png","d-0072","축하3단화환[왕특대]",180000,200000,"",""],["40555","141973/43b53c33d5f84b50cf6f21e13329b087.png","d-5058","축하4단화환",150000,175000,"",""],["39109","138580/fe6a698e222c6cf8d763b6759e0b7717.png","d-0081","축하4단화환[특대]",200000,220000,"",""],["39110","138583/a9f49428994312a40546e2ae0b6dc2f1.png","d-0082","축하5단화환[기본]",200000,220000,"",""],["39104","138565/5f340a60029380d37a1e8a6bfa5c1f28.png","d-0061","축하5단화환[특대]",250000,275000,"",""],["40554","141970/c0f3c7f44848166ecb4adf7166c36300.png","d-5052","축하장미오브제",300000,330000,"","수도권 일부배송"],["38461","136684/914123c1e7969e421e4a864930a09e6f.jpg","f-0005","축하쌀화환1호-10kg",100000,110000,"",""],["38463","136688/05ef4d933265351c353c052a99c75e66.jpg","f-0007","축하쌀화환2호-20kg",145000,160000,"",""],["38465","136692/8f7ac69355e68ed28661180e31b62267.jpg","f-0009","축하쌀화환3호-30kg",190000,209000,"",""]]},{"key":"condo","id":"10F886","name":"근조화환","sub":"애도의 마음을 전하세요","en":"CONDOLENCE","use":"장례식장·추모","items":[["41147","146184/70ebf677663e47a5e22899b3dbf1ae43.png","e-0001kb","근조3단",49000,100000,"",""],["41148","146190/e1c3bd25286edb985912ac0e1aa6b8d8.png","e-0002kb","근조3단화환",59000,110000,"",""],["39042","138379/37b94213fb8987b642dc3480bcaf4b48.png","e-0080","근조3단화환[대]",130000,143000,"",""],["39041","138376/04ed45da9287664f29972f18ad3ab0b8.png","e-0067","근조3단[고급]",140000,154000,"",""],["39047","138394/924f6863003460498d63fd5e23019ac6.png","e-5020","근조3단화환[특대]",150000,170000,"",""],["39046","138391/d05c29c0c4d443a20fd45cbceadc013b.png","e-0069","근조3단[왕특대]",180000,200000,"",""],["39077","138484/a85ba080d27fa6eb733545ed4688f40c.png","e-0058","근조4단화환",150000,170000,"",""],["39082","138499/6ff77dfde88fbea2f126c03ff8954b6f.png","e-0060","근조5단화환",200000,220000,"",""],["39055","138418/c8288f261f1e1d7335063fe9648fb778.png","e-5028","근조바구니",50000,65000,"",""],["39057","138424/faf28495fe269df906c16daea57f947c.png","e-0073","근조바구니[특]",70000,90000,"",""],["39065","138448/a6bba5fb3d3ee4e21c5ac2cbc8b94130.png","e-0075","근조스탠드1단",80000,100000,"",""],["39068","138457/fc7aaf3f75c598856ae1109faf06aab1.png","e-0076","근조스탠드2단",123000,150000,"",""],["38462","136686/227d7db51b45ce98d16ecdcdde7ff173.jpg","f-0006","근조쌀화환1호-10kg",100000,110000,"",""],["38464","136690/5e8b9797e7ad7fbcb3e328b674202655.jpg","f-0008","근조쌀화환2호-20kg",145000,160000,"",""],["38466","136694/0f4dc1baf018cb4e906121b044e7ff07.jpg","f-0010","근조쌀화환3호-30kg",190000,209000,"",""]]},{"key":"bouquet","id":"553","name":"꽃다발","sub":"설렘을 한 아름 안겨 주세요","en":"FLOWER BOUQUET","use":"생일·졸업·프로포즈","items":[["41043","145296/9867437122918bd982da8fd411588908.png","b-0064","핑크장미 (총높이 약40cm)",62000,68200,"",""],["41051","145357/d3270f5f156ded2778f2ab6f09ca4ee7.png","b-0069","프리저브드 블루 (총높이 약45cm)",62000,68200,"",""],["41047","145324/9917086b6c085b23fea4f5f32142ea09.png","b-0068","꽃다발 (총높이 약45cm)",62000,68200,"",""],["41044","145303/ee1e42b7fa58211bbf1fa0df8214499b.png","b-0065","연핑크수국 (총높이 약50cm)",62000,68200,"",""],["41045","145309/790b6db7ddb093afc48b751d0fcf5496.png","b-0066","블루수국 (총높이 약50cm)",62000,68200,"",""],["41052","145363/b2415372ac80d25758728bc2bb8263ad.png","b-0070","프리저브드 핑크 (총높이 약45cm)",62000,68200,"",""],["41054","145377/c601968bcc8c3bff13c0b6d92d06c1a3.png","b-0071","혼합 꽃다발 (총높이 약45cm)",62000,68200,"",""],["41062","145447/34fed8b873d7dd2197b24423261578b6.png","b-0073","핑크혼합꽃다발 (총높이 약45cm)",62000,68200,"",""],["41063","145456/f1082420b3c2bf92caa658b631ed344b.png","b-0072","장미혼합다발 (총높이 약45cm)",62000,68200,"",""],["41069","145504/5386fc4d3007bf96f5241d243ad0adc7.png","b-0074","장미혼합 꽃다발 (총높이 약55cm)",72000,79200,"",""],["40429","141355/b6983299cb83605c8aaf13c0f663e683.png","b-0003","너만보여",110000,0,"",""],["41046","145315/dc12a3768e531fdfbf069e2b2c8a45a5.png","b-0067","대형꽃다발 (총높이 약80cm)",160000,190000,"",""]]},{"key":"basket","id":"10F2B1","name":"꽃바구니","sub":"감사와 축하를 담은 바구니","en":"FLOWER BASKET","use":"생일·기념일·병문안","items":[["41060","145430/b15bfdc7abf14a8fdcd18a7933ee7509.png","a-0279","혼합바구니 (총높이 약35cm)",60000,70000,"",""],["41034","145226/49b7a8d7b1a3e801470d0292b97af2ff.png","a-0260","혼합바구니 (가로 약15cm)",60000,70000,"",""],["41068","145498/9d613ef535829366cf74893f02ff32ca.png","a-0285","혼합바구니 (총높이 약35cm)",63000,69200,"",""],["41048","145331/b708f85c768788e880f5e18596ff39ee.png","a-0270","핑크혼합바구니 (총높이 약35cm)",60000,66200,"BEST",""],["41046","145315/dc12a3768e531fdfbf069e2b2c8a45a5.png","b-0067","대형꽃다발 (총높이 약80cm)",160000,190000,"",""],["41055","145385/1601915cfe37f67acc0e064e926625db.png","a-0274","수국혼합 바구니 (총높이 약45cm)",120000,132000,"",""],["41058","145410/0cb0a50c27328ea295a74aee86fda65e.png","a-0277","핑크수국 바구니 (총높이 약60cm)",130000,150000,"",""],["41041","145280/69b79296db412d1b615e32d4ee66e5fe.png","a-0267","혼합바구니 (총높이 약35cm내외)",60000,70000,"",""],["41057","145403/7e6caaebe66fce2f69c97ac35cf26da7.png","a-0276","노랑장미 혼합 (총높이 약40cm)",65000,75000,"",""],["41053","145370/6a6c91d209b05ea5523e66952f8d704a.png","a-0273","핑크 혼합바구니 (총높이 약35cm)",65000,75000,"",""],["41035","145234/87d308e908fee7a533527ec36926785a.png","a-0261","핑크혼합 (총높이 약40cm내외)",70000,80000,"",""],["41050","145348/17ad296756ce8267eaa47c0bbce13e89.png","a-0272","퍼플 혼합바구니 (총높이 약35cm)",65000,75000,"",""],["41049","145340/d10c4edbcd03552668fe63f71d4a1479.png","a-0271","붉은 혼합바구니 (총높이 약40cm)",75000,82200,"BEST",""],["41040","145271/ecfe221022baebfbdab041f294be9e81.png","a-0266","블루수국 혼합 (총높이 약35cm)",70000,80000,"",""],["41036","145242/bd915db956e3d37ab140199e9c66317a.png","a-0262","핑크수국 (총높이 약30cm)",75000,85000,"",""],["40526","141897/6566a9f92d5ade688080efa7c37844c6.png","a-0134","어울림",60000,70000,"",""],["41067","145490/3abce6f025381b2af3189415e003b4b9.png","a-0284","장미혼합 바구니 (총높이 약40cm)",65000,75000,"",""],["40517","141871/94577488307d53b786b02e01d39452f6.png","a-0125","따스한햇살",55000,65000,"",""],["40531","141911/9263c1e8c36ee5ec6a24d771512f6ca4.png","a-0139","사랑의맹세",89000,99000,"",""],["40545","149342/4a04ad8809a397c6381eff4aff865aae.png","a-0154","좋은날",79000,89000,"",""]]},{"key":"plant","id":"10F0B6","name":"관엽화분","sub":"공간을 살리는 초록 선물","en":"PLANT POTS","use":"개업·이사·사무실","items":[["41073","145531/4e9e77c3968b1e76d7d18e948cae4f4d.png","i-0521","탁상용 스투키 (총 높이 40cm 내외)",50000,0,"",""],["40935","144423/1ee809aa908cc294b016a3ff52186dac.png","i-0399","뱅갈고무나무 (흰색원형화분)",110000,130000,"",""],["41072","145526/8fa1eb0b943af7185de48a26f54e8f28.png","i-0520","탁상용 금전수 (총 높이 40cm 내외)",50000,0,"",""],["41028","145166/fad8be65d9e5eb1d835ecdd34a1bd2c2.png","i-0516","이레카야자 흰색(총높이 약160cm)",120000,140000,"",""],["40931","144394/f12ce3c3e209d66563bd3220dd9d82a7.png","i-0403","녹보수 (총높이 약136cm)",105000,120000,"",""],["40896","144114/2a09215eac2671623387ed5e282c0a56.png","i-0457","황금죽 미니(총높이 약65cm)",60000,70000,"",""],["41018","145073/71ea325d68c9676c78fbe8eacb5d9bc0.png","i-0505","행운목 흰색원형(총높이 약200cm)",220000,240000,"",""],["40963","144661/1b379ea6a9486fdd31c13796787d7446.png","i-0475","황금죽 흰색원형(총높이 약 160cm)",112000,130000,"",""],["40933","144408/e93ec5af882f78d01b259ce6099fc2c6.png","i-0401","금전수 (총높이 약105cm)",105000,120000,"HOT",""],["40976","144738/b11b05b7744c7335e752366d1dcd71c8.png","i-0476","여인초 흰색롱분(총높이 약130cm)",105000,120000,"",""],["41015","145049/689b37b0fff49e40102d68e33a8a1f6b.png","i-0502","파키라 흰색사각(총높이 약 125~150cm)",110000,130000,"",""],["40956","144603/2a1c698e2e878b80579f9b7eec8a7d4e.png","i-0468","스투키 검정사각(총높이 약95cm)",108000,120000,"",""],["40921","144320/41bfe4cdf93438c03561e495cbc9894b.png","i-0414","여인초 (총높이 약150cm)",130000,150000,"",""],["40996","144889/d114940a4b296dcbea659828f5413fd3.png","i-0492","크로톤 흰색원형(총높이 약90cm)",55000,60000,"",""],["40997","144894/7f52a2fa0a67a11902efc856685da6e0.png","i-0493","크로톤 흰색원형(총높이 약135cm)",120000,140000,"",""],["41011","145012/72be1f59af70fcd860373d83722e5719.png","i-0498","떡갈고무나무 (총높이 약50cm)",55800,62000,"",""],["40995","144884/032724574bdf74401e7be2f598686367.png","i-0491","크로톤 흰색원형(총높이 약135cm)",140000,160000,"",""],["40981","144781/5ea1c761c62307c1fc6041a3189ededd.png","i-0481","녹보수 흰색원형(총높이 약170cm)",148000,165000,"",""],["40980","144772/d5041ee097645f06d689fce1dccda2b2.png","i-0480","녹보수 흰색사각(총높이 약110cm)",110000,130000,"",""],["40994","144876/c0501325eda10c88f9f6a3848bda594c.png","i-0490","크로톤 회색사각(총높이 약110cm)",99000,110000,"",""]]},{"key":"orchid","id":"10FB84","name":"동양란","sub":"기품 있는 승진·취임 선물","en":"ORIENTAL ORCHID","use":"승진·취임·감사","items":[["38291","145686/924ee34a8bf0a6b2fba975617f6fc3fc.png","g-0030","철골소심",50000,60000,"",""],["40500","145580/d6548018af2adb6deb632e0bc431eb23.png","3-d156","황룡금",90000,100000,"",""],["41031","145197/d55b2b6a3c25e53fa2d3e4f4cdb3334e.png","g-0096","동양란(총높이 약60cm내외)",99000,109000,"BEST",""],["40494","145587/c708b1fe0f461e690573be05eb7425de.png","3-d1542","태평양",104500,110000,"",""],["41022","145108/6fc2c6c74f8cde43fc30d378e0aa502b.png","g-0094","금기 도자기(총높이 약60cm)",90000,100000,"",""],["40992","144862/267bae333f36fdb5820dee195136fe5c.png","g-0092","감사의 마음 (총높이 약55cm)",52900,55600,"BEST",""],["38281","145676/1c5ed72df298386975490b13c1627ed9.png","g-0020","동양란 투각",140000,0,"",""],["38293","145696/f5ded8dbb1e034562a1cbb4d31b80af7.png","g-0032","태양금(투각분)",150000,0,"",""],["40492","145573/5846808a682f3b9e39ba723f85f102b3.png","3-d151","금기[스페셜]",126000,140000,"",""],["38850","145631/d8fc21af1bb6afd79c3811621f9de8d4.png","g-0043","황룡금",135000,150000,"",""],["38282","135880/17ebfb01fda5426c79b0d2527ae70114.jpg","g-0021","소심",95000,100000,"",""],["40491","145566/d685601e41362898d8c44d57a656281b.png","3-d150","철골소심",60000,66000,"",""],["38299","145719/13e8807c5b68e12ca16849e3f57319a0.png","g-0038","태양금(투각분)",210000,231000,"",""],["38280","135873/372a1bff4bed4cc40347aa75ec6fa810.jpg","g-0019","동양란",120000,132000,"",""],["41099","145888/e70cc5919a4355b598a85f08cce63141.png","g-0083","황룡금 투각(총높이 약65cm내외)",100000,110000,"",""],["38296","145711/efda742ca564aeb03f2e829e7e9f8d91.png","g-0035","환희(도자기분)",140000,0,"",""],["38297","145715/afb652ee838f8bafb325f9156314b095.png","g-0036","환희(도자기분)",160000,176000,"BEST",""],["38301","145724/fa817de133c1e5b6b7ed5a108545f67a.png","g-0040","황룡관",153000,170000,"",""],["38295","145706/308dcf5539d19f810cbb10d7cd86dfd4.png","g-0034","환희",90000,100000,"",""],["38263","145597/389ee79c8593f37b5fb210bb603f28c1.png","g-0002","금기",162000,180000,"",""]]},{"key":"western","id":"10FD54","name":"서양란","sub":"화사하게 오래가는 호접란","en":"TROPICAL ORCHID","use":"개업·생일·기념일","items":[["40945","144504/3e0d56ab36465552ac12409b56ab7261.png","h-0446","만천홍 검정원형(총높이 약39cm)",100000,0,"HOT",""],["40939","144460/da0b304b42e7d61e473888461c687343.png","h-0456","핑크호접 (총높이 약70cm)",140000,154000,"BEST",""],["40941","144472/97f2214b84003c92fb490052f15fc2d1.png","h-0455","감사의 마음/호접란(총높이 약50cm내외)",120000,0,"",""],["38381","145770/68e54da57742d107a6196379697afc67.png","h-0078","포츈",110000,121000,"",""],["38363","145768/37149f9f08c8954e9a1b86e47f8da839.png","h-0060","웨딩",150000,165000,"",""],["40983","144799/dc01c2c41dbd5919effbe6a9e4067229.png","h-0473","만천홍 흰색원형(총높이 약65cm)",155000,170000,"",""],["40940","144465/1dcc83df40b5af73ff756eb0fc23ee0f.png","h-0454","싱그러운 호접란(검정/총높이 약50cm내외)",90000,99000,"BEST",""],["40970","144716/5ae7beb055f147f1241e95ce050c0395.png","h-0472","핑크호접 흰색(총높이 약65cm)",145000,160000,"",""],["41025","145139/9b50f055671b187a2ef3407de948c55d.png","h-0476","핑크호접 흰색(총높이 약70cm)",140000,155000,"",""],["38323","145761/0ca9c1dda5e628509d7adc8e404c8f95.png","h-0020","만천홍",70000,0,"",""],["40969","144710/c821a2fd34ea33c24602d0dabe04141c.png","h-0471","엘레강스 검정(총높이 약52cm)",145000,160000,"",""],["40942","144479/b310b50704fbb05c805974ee19e136ba.png","h-0449","선셋 (총높이 약70cm)",140000,154000,"BEST",""],["41027","145157/b4ea23c2ece0d41f4a5880d26f27694d.png","h-0477","핑크호접 회색(총높이 약65cm내외)",110000,120000,"",""],["41032","145206/f3ec34d4e18535a5a7c40a237c0d0cb0.png","h-0478","기쁨의 선물/호접란(총높이 약50cm내외)",100000,110000,"",""],["41021","145097/da541b74ae893c6664bb67f8025ca2c7.png","h-0475","금공주 검정원형(총높이 약50cm)",120000,132000,"BEST",""],["38398","145772/e1e2797e22ccb799d3cc862830a53399.png","h-0095","호접(핑크)",140000,0,"",""],["38336","145762/f7dce4e5972b983319b071bc3cfe9a75.png","h-0033","만천홍",160000,0,"",""],["38352","145765/579c17a48b228ba28f7c1108d702fc30.png","h-0049","에버나잇",140000,0,"",""],["38350","145764/694edb224358e8c2a4d16b7995d2d972.png","h-0047","애플파이",130000,143000,"",""],["38307","145760/b286da98837fb735847bfd73a7979cae.png","h-0004","그린스마일",180000,0,"",""]]},{"key":"bonsai","id":"10F93D","name":"분재","sub":"오래 곁에 두는 소장 선물","en":"BONSAI","use":"취임·장수·소장","items":[["40828","143567/b467d9cf2eb1a079240468446a30978d.png","i-0273","인삼팬더",50000,60000,"",""],["38257","135763/c5337b4a770091d8497da24185c08f65.jpg","j-0031","해송(분재)",225000,250000,"",""],["38249","135725/2c2dc678018b2dfb77a4b7ce6d59e818.jpg","j-0023","진백(분재)",155000,175000,"",""],["38255","135753/9ee02f2a02b6a7aff178c032aca4542d.jpg","j-0029","해송(분재)",270000,300000,"",""],["38848","137607/bfc6e1382506f74146d8d97ee6a2b2d4.jpg","j-0037","진백",250000,280000,"",""],["38849","137612/df8053de940366bac8d00b57f039f9f9.jpg","j-0038","해송분재",270000,300000,"",""],["38251","135734/6610a9df8b76b17d557adfa9f417082e.jpg","j-0025","진백(분재)",225000,250000,"",""],["38252","135739/cdbaff7a4da42d7690ccb84e0cf75abb.jpg","j-0026","진백(청자)",155000,175000,"",""],["38162","135292/322dc8f40eb4edcdc49b0a54092c097c.jpg","i-0124","청자해송",170000,190000,"",""],["38243","135696/c494d15963d613bb87ead8619e8e4574.jpg","j-0017","도자기해송",230000,250000,"",""],["38258","135768/10adef4b7dfd2e5b2098a403f71427fb.jpg","j-0032","해송(청자)",180000,200000,"",""],["38259","135773/497e20f3859c06a5f6af9e07b93a3abe.jpg","j-0033","해송(청자)",225000,250000,"",""],["38253","135744/4a0c656374e6a4799297f13ce8efb215.jpg","j-0027","진백(청자)",270000,300000,"",""],["38250","135729/c6e12594094f9cd156dc3cd58d27e8c2.jpg","j-0024","진백(분재)",190000,210000,"",""],["39562","139582/855d8db3b77534842c7bd06893133cf8.jpg","E2i64","해송",230000,260000,"",""],["38240","135681/a80ecd92ca0319cb1e7d740a77f30c98.jpg","j-0014","해송",320000,350000,"",""]]},{"key":"fruit","id":"10F66E","name":"과일바구니","sub":"정성 가득 제철 과일","en":"FRUIT BASKET","use":"명절·감사·병문안","items":[["41117","145989/cccdef45b4e6e14c8b8fd8bd48515808.png","q-0006","과일바구니",140000,160000,"","수도권배송"],["41120","146002/00bc498c7ae65ca1e1cc4957283dbfa7.png","q-0007","과일바구니",170000,190000,"","수도권배송"],["41121","146011/5d548eac5ad9ae08e043dd65b547d4a4.png","q-0008","과일바구니",200000,220000,"","수도권배송"],["41122","146013/804de791900b86244d5296d6ce5399a5.png","q-0009","과일바구니",120000,140000,"","수도권배송"]]}];
+const REF='agencyid=sky2003x', BASE='https://shop4.flowerbiz.co.kr';
+const pURL=id=>`${BASE}/products/${id}?${REF}`;
+const img=s=>{const [n,h]=s.split('/');return `${BASE}/thumbnail/${n}/500x500/${h}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const DESC={celeb:'재사용이 아닌 생화로 정성껏 제작합니다.',condo:'삼가 고인의 명복을 빕니다.',bouquet:'설렘을 한 아름 안겨 주세요.',basket:'감사와 축하를 담은 꽃바구니.',plant:'공간을 살리는 초록 선물.',orchid:'받는 분의 품격을 높여 드립니다.',western:'화사하게 오래가는 호접란.',bonsai:'오래 곁에 두는 소장 선물.',fruit:'정성 가득 담은 과일 선물.'};
+const ALL=[];CATS.forEach(c=>c.items.forEach(it=>{if(ALL.some(p=>p.id===it[0]))return;ALL.push({id:it[0],im:it[1],code:it[2],name:it[3],price:it[4],orig:it[5],badge:it[6],ship:it[7],cat:c.key})}));
+const byKey=Object.fromEntries(CATS.map(c=>[c.key,c]));
+const list=k=>byKey[k].items.map(it=>ALL.find(p=>p.id===it[0]));
+const pick=(k,i=0)=>list(k)[i]||list(k)[0];
+const off=p=>p.orig>p.price?Math.round((p.orig-p.price)/p.orig*100):0;
+const card=p=>`<a class="pd" href="${pURL(p.id)}" target="_blank" rel="noopener" data-pid="${esc(p.id)}"><div class="im"><img src="${img(p.im)}" alt="${esc(p.name)}" width="500" height="500" loading="lazy" decoding="async"></div><div class="nm">${esc(p.name)}</div>${p.orig>p.price?`<div class="op">${won(p.orig)}</div>`:''}<div class="pr">${off(p)?`<i>%</i>`:''}${won(p.price)}</div></a>`;
+
+/* GNB + 전체보기 */
+$('gnb').innerHTML=CATS.map(c=>`<a href="#c-${c.key}" data-k="${c.key}">${esc(c.name)}</a>`).join('');
+const BANDS=[['p5','5만원대',p=>p.price<60000],['p10','10만원 이하',p=>p.price<=100000],['p20','10~20만원',p=>p.price>100000&&p.price<=200000],['p30','20만원 이상',p=>p.price>200000]];
+$('megaIn').innerHTML=`<div><h4>꽃 선물</h4>${['bouquet','basket','fruit'].map(k=>`<a href="#c-${k}">${esc(byKey[k].name)}</a>`).join('')}</div><div><h4>화환</h4>${['celeb','condo'].map(k=>`<a href="#c-${k}">${esc(byKey[k].name)}</a>`).join('')}</div><div><h4>난 · 식물</h4>${['orchid','western','plant','bonsai'].map(k=>`<a href="#c-${k}">${esc(byKey[k].name)}</a>`).join('')}</div><div><h4>가격대</h4>${BANDS.map(b=>`<a href="#b-${b[0]}">${b[1]}</a>`).join('')}<a href="#s-sale">할인 특가</a></div>`;
+const mega=$('mega'),allBtn=$('allBtn');
+allBtn.onclick=()=>{const on=!mega.classList.contains('on');mega.classList.toggle('on',on);allBtn.setAttribute('aria-expanded',on)};
+mega.addEventListener('click',e=>{if(e.target.closest('a')){mega.classList.remove('on');allBtn.setAttribute('aria-expanded','false')}});
+document.addEventListener('click',e=>{if(!e.target.closest('.gnb')){mega.classList.remove('on');allBtn.setAttribute('aria-expanded','false')}});
+const pr=pick('celeb',0);$('promo').innerHTML=`<img src="${img(pr.im)}" alt="" width="48" height="48"><span><b>3단화환 ${won(pr.price)} 기획전</b><span>축하·근조 3단화환</span></span>`;
+
+/* 아이콘 카테고리 */
+const CI={celeb:0,condo:0,bouquet:4,basket:6,plant:8,orchid:2,western:1,bonsai:1,fruit:0};
+$('icats').innerHTML=CATS.map(c=>`<a class="ic" href="#c-${c.key}"><img src="${img(pick(c.key,CI[c.key]).im)}" alt="" width="48" height="48" loading="lazy">${esc(c.name)}</a>`).join('');
+
+/* 슬라이드 */
+const SL=[['love &amp; flower','사랑/고백','사랑하는 사람에게<br>꽃으로 마음을 전하세요','bouquet',[0,4],'sl1'],['green interior','개업/이전','공간을 살리는 초록 선물<br>관엽화분·호접란','plant',[8,1],'sl2'],['thank you','감사/승진','품격 있는 축하에는<br>동양란·서양란','orchid',[2,0],'sl3'],['congratulations','축하·근조화환','3단화환 49,000원부터<br>전국으로 보내드려요','celeb',[0,1],'sl4']];
+$('slides').innerHTML=SL.map(([e,h,p,k,is,cl],i)=>`<div class="sl ${cl}" role="group" aria-label="${i+1} / ${SL.length}"><div><em>${e}</em><h2>${h}</h2><p>${p}</p><a class="go" href="#c-${k}">바로가기 ›</a></div><div class="pics">${is.map(j=>{const q=k==='celeb'&&j===1?pick('condo',0):pick(k,j);return `<img src="${img(q.im)}" alt="${esc(q.name)}" width="500" height="500"${i?' loading="lazy"':''}>`}).join('')}</div></div>`).join('');
+const slides=$('slides'),sl=[...slides.children],dots=$('dots');let cur=0,timer;
+dots.innerHTML=sl.map((_,i)=>`<button type="button" aria-label="${i+1}번 배너"></button>`).join('');
+const mark=()=>[...dots.children].forEach((d,i)=>d.toggleAttribute('aria-current',i===cur));
+const go=i=>{cur=(i+sl.length)%sl.length;slides.scrollTo({left:sl[cur].offsetLeft,behavior:reduce?'auto':'smooth'});mark()};
+slides.addEventListener('scroll',()=>{const i=Math.round(slides.scrollLeft/slides.clientWidth);if(i!==cur){cur=i;mark()}},{passive:true});
+const restart=()=>{clearInterval(timer);if(!reduce)timer=setInterval(()=>{if(!document.hidden&&!$('home').hidden)go(cur+1)},4500)};
+$('slP').onclick=()=>{go(cur-1);restart()};$('slN').onclick=()=>{go(cur+1);restart()};
+dots.onclick=e=>{const b=e.target.closest('button');if(b){go([...dots.children].indexOf(b));restart()}};
+slides.addEventListener('pointerenter',()=>clearInterval(timer));slides.addEventListener('pointerleave',restart);mark();restart();
+
+/* HOT item 작은 슬라이드 */
+const HOT=[pick('condo',0),pick('bouquet',0),pick('basket',6),pick('plant',1)];let hi=0;
+const showHot=()=>{$('hot').innerHTML=card(HOT[hi]);$('hotNum').innerHTML=HOT.map((_,i)=>i===hi?`<b style="color:var(--c)">${i+1}</b>`:i+1).join('')};
+showHot();if(!reduce)setInterval(()=>{if(!document.hidden&&!$('home').hidden){hi=(hi+1)%HOT.length;showHot()}},3500);
+
+/* 추천 BEST 1~4 */
+const BEST=[pick('bouquet',0),pick('basket',6),pick('celeb',0),pick('plant',8)];
+const bst=(p,i)=>`<div class="bst"><div class="rb"><small>추천</small><span>${i+1}</span></div>${card(p)}</div>`;
+$('best').innerHTML=bst(BEST[0],0)+bst(BEST[1],1)+`<div class="stand" aria-hidden="true"><div class="ban"><em>Best Item</em><small>가치플라워<br>추천 상품</small></div><div class="pole"></div><div class="foot"></div></div>`+bst(BEST[2],2)+bst(BEST[3],3);
+
+/* HOT ITEM 탭 */
+$('htabs').innerHTML=CATS.map((c,i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-k="${c.key}">${esc(c.name)}</button>`).join('');
+const showH=k=>{[...$('htabs').children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));$('hgrid').innerHTML=list(k).slice(0,4).map(card).join('')};
+$('htabs').onclick=e=>{const b=e.target.closest('button');if(b)showH(b.dataset.k)};showH(CATS[0].key);
+
+/* 카테고리 2단 블록 */
+const featured=p=>`<div class="feat" data-pid="${esc(p.id)}" role="button" tabindex="0"><div class="im"><img src="${img(p.im)}" alt="${esc(p.name)}" width="500" height="500" loading="lazy"></div><b>${esc(p.name)}</b><small>${esc(DESC[p.cat])}</small>${p.orig>p.price?`<div class="op">${won(p.orig)}</div>`:''}<div class="pr">${won(p.price)}</div></div>`;
+$('blocks').innerHTML=CATS.map(c=>{const l=list(c.key);return `<section class="blk" aria-labelledby="bk-${c.key}"><div class="bh"><div><h3 id="bk-${c.key}">${esc(c.name)}</h3><p>${esc(DESC[c.key])}</p></div><a href="#c-${c.key}">더보기 &gt;</a></div><div class="bb">${featured(l[0])}<div class="mini">${l.slice(1,5).map(card).join('')}</div></div></section>`}).join('');
+
+/* 기념일 계산 */
+const pad=n=>String(n).padStart(2,'0');
+const fmt=d=>`${d.getFullYear()}.${pad(d.getMonth()+1)}.${pad(d.getDate())}`;
+const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
+function calcAnniv(){const v=$('anDate').value,ty=$('anType').value,L=$('anList');if(!v){L.innerHTML='<li style="grid-column:1/-1">날짜를 넣으면 다가오는 기념일을 보여드려요.</li>';return}
+ const [y,m,d]=v.split('-').map(Number),base=new Date(y,m-1,d),t0=today(),items=[];
+ const addDays=n=>{const x=new Date(base);x.setDate(x.getDate()+n-(ty==='love'?1:0));return x};
+ const days=ty==='love'?[100,200,300,500,1000,1500,2000,3000]:ty==='baby'?[50,100,200,300,1000]:[100,1000,2000,3000];
+ days.forEach(n=>items.push([`${n}일`,addDays(n)]));
+ for(let k=1;k<=(ty==='baby'?3:30);k++){const x=new Date(y+k,m-1,d);items.push([ty==='wed'?`결혼 ${k}주년`:ty==='baby'?`${k}번째 생일`:`${k}주년`,x])}
+ items.sort((a,b)=>a[1]-b[1]);
+ const up=items.filter(i=>i[1]>=t0).slice(0,8);const L2=(up.length?up:items.slice(-8));
+ L.innerHTML=L2.map(([n,x])=>{const dd=Math.round((x-t0)/864e5);const soon=dd>=0&&dd<=30;return `<li class="${soon?'soon':''}${dd<0?' past':''}"><b>${n}</b><span>${fmt(x)} · ${dd===0?'오늘!':dd>0?'D-'+dd:'D+'+(-dd)}</span></li>`}).join('');
+ try{localStorage.setItem('gfAnniv',v+'|'+ty)}catch(_){}}
+try{const s=localStorage.getItem('gfAnniv');if(s){const [v,t]=s.split('|');$('anDate').value=v;$('anType').value=t}}catch(_){}
+$('anDate').addEventListener('input',calcAnniv);$('anType').addEventListener('change',calcAnniv);$('anForm').onsubmit=e=>e.preventDefault();calcAnniv();
+
+/* 경조사어 도우미 */
+const PH=[['개업',[['祝開業','축 개업'],['祝發展','축 발전'],['祝繁榮','축 번영'],['祝盛業','축 성업'],['대박 나세요','한글 문구'],['번창하세요','한글 문구']]],['승진·취임',[['祝昇進','축 승진'],['祝榮轉','축 영전'],['祝就任','축 취임'],['祝榮進','축 영진'],['승진을 축하드립니다','한글 문구']]],['결혼',[['祝結婚','축 결혼'],['祝華婚','축 화혼'],['祝聖婚','축 성혼'],['결혼을 축하합니다','한글 문구']]],['근조',[['謹弔','근조'],['謹悼','근도'],['弔意','조의'],['삼가 故人의 冥福을 빕니다','삼가 고인의 명복을 빕니다'],['삼가 고인의 명복을 빕니다','한글 문구'],['깊은 애도를 표합니다','한글 문구']]],['생일·감사',[['祝生日','축 생일'],['祝壽宴','축 수연'],['祝古稀','축 고희(70세)'],['생신을 축하드립니다','한글 문구'],['감사합니다','한글 문구'],['사랑합니다','한글 문구']]],['행사',[['祝展示會','축 전시회'],['祝公演','축 공연'],['祝竣工','축 준공'],['祝移轉','축 이전'],['성공적인 행사를 기원합니다','한글 문구']]]];
+$('htab').innerHTML=PH.map((p,i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-i="${i}">${p[0]}</button>`).join('');
+const showPh=i=>{[...$('htab').children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$('hbody').innerHTML=PH[i][1].map(([a,b])=>`<button type="button" class="ph" data-copy="${esc(a)}"><b>${esc(a)}</b><small>${esc(b)} · 눌러서 복사</small></button>`).join('')};
+$('htab').onclick=e=>{const b=e.target.closest('button');if(b)showPh(+b.dataset.i)};showPh(0);
+$('hbody').onclick=async e=>{const b=e.target.closest('[data-copy]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);toast(`"${b.dataset.copy}" 문구를 복사했어요`)}catch(_){toast('복사가 안 되면 문구를 길게 눌러 직접 복사해 주세요')}};
+
+/* 목록 화면 */
+const home=$('home'),lv=$('list');let lState=null,sortBy='rec';
+const SYN={'화환':['celeb','condo'],'축하':['celeb'],'근조':['condo'],'장례':['condo'],'개업':['celeb','plant','western'],'승진':['orchid','western'],'난':['orchid','western'],'호접':['western'],'화분':['plant'],'관엽':['plant'],'꽃다발':['bouquet'],'바구니':['basket'],'과일':['fruit'],'분재':['bonsai'],'생일':['basket','bouquet'],'장미':['bouquet','basket']};
+const searchItems=q=>{const t=q.replace(/\s+/g,'').toLowerCase();if(!t)return[];const cs=Object.entries(SYN).filter(([k])=>t.includes(k)).flatMap(([,v])=>v);return ALL.filter(p=>p.name.replace(/\s+/g,'').toLowerCase().includes(t)||p.code.toLowerCase().includes(t)||cs.includes(p.cat))};
+function renderList(){let a=[...lState.items];if(sortBy==='low')a.sort((x,y)=>x.price-y.price);if(sortBy==='high')a.sort((x,y)=>y.price-x.price);if(sortBy==='name')a.sort((x,y)=>x.name.localeCompare(y.name,'ko'));$('lCount').textContent=a.length;$('lGrid').innerHTML=a.length?a.map(card).join(''):`<div class="empty"><b>"${esc(lState.title)}" 검색 결과가 없어요</b>다른 검색어로 찾아보시거나 <a href="tel:07077051310" style="color:var(--c2);font-weight:700">070-7705-1310</a>으로 전화 주세요.</div>`;[...$('srt').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===sortBy))}
+function showList(st){lState=st;sortBy='rec';home.hidden=true;lv.hidden=false;$('lTitle').textContent=st.title;$('lCrumb').textContent=st.crumb;$('lSub').textContent=st.sub||'';$('subc').innerHTML=st.subc||'';document.querySelectorAll('#gnb a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.k===st.key));renderList();scrollTo({top:0})}
+function showHome(){home.hidden=false;lv.hidden=true;document.querySelectorAll('#gnb a').forEach(a=>a.removeAttribute('aria-current'))}
+$('srt').onclick=e=>{const b=e.target.closest('[data-s]');if(b){sortBy=b.dataset.s;renderList()}};
+const chips=k=>CATS.map(c=>`<a href="#c-${c.key}"${c.key===k?' aria-current="true"':''}>${esc(c.name)}</a>`).join('');
+function route(){const h=decodeURIComponent(location.hash.slice(1));
+ if(h.startsWith('c-')&&byKey[h.slice(2)]){const c=byKey[h.slice(2)];showList({key:c.key,title:c.name,crumb:c.name,sub:DESC[c.key],items:list(c.key),subc:chips(c.key)});return}
+ if(h.startsWith('b-')){const b=BANDS.find(x=>x[0]===h.slice(2));if(b){showList({title:b[1],crumb:'가격대별',sub:'전체 카테고리에서 골랐어요',items:ALL.filter(b[2]).sort((x,y)=>x.price-y.price),subc:BANDS.map(x=>`<a href="#b-${x[0]}"${x===b?' aria-current="true"':''}>${x[1]}</a>`).join('')});return}}
+ if(h==='s-sale'){showList({title:'할인 특가',crumb:'특가',sub:'정상가 대비 할인 폭이 큰 상품',items:ALL.filter(p=>off(p)>=15).sort((a,b)=>off(b)-off(a))});return}
+ if(h==='search'&&lState&&lState.q)return;
+ if(!h||h==='top'){showHome();return}
+ if(!lv.hidden){showHome();setTimeout(()=>{const el=document.getElementById(h);el&&el.scrollIntoView()},0)}}
+addEventListener('hashchange',route);route();
+document.addEventListener('click',e=>{if(e.target.closest('[data-home]')){e.preventDefault();history.pushState(null,'',location.pathname+location.search);showHome();scrollTo({top:0,behavior:'smooth'})}});
+$('schForm').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(!q){$('q').focus();return}$('q').blur();showList({q,title:q,crumb:'검색 결과',sub:`"${q}" 검색 결과`,items:searchItems(q)});if(location.hash!=='#search')history.pushState(null,'','#search')};
+
+/* 제품상세(빠른보기) + 최근 본 상품 */
+const qv=$('qv'),dim=$('dim');let lastFocus=null;
+const RV='gfRecent';
+const getRv=()=>{try{return JSON.parse(localStorage.getItem(RV)||'[]').filter(id=>ALL.some(p=>p.id===id))}catch(_){return[]}};
+function drawRv(){const r=getRv().slice(0,3);$('recent').innerHTML=r.length?r.map(id=>{const p=ALL.find(x=>x.id===id);return `<a href="${pURL(p.id)}" data-pid="${esc(p.id)}" title="${esc(p.name)}"><img src="${img(p.im)}" alt="${esc(p.name)}" width="70" height="70" loading="lazy"></a>`}).join(''):'<p>최근 본<br>상품이<br>없어요</p>'}
+function openQv(p){lastFocus=document.activeElement;const c=byKey[p.cat];const isW=p.cat==='celeb'||p.cat==='condo';
+ try{const r=getRv().filter(x=>x!==p.id);r.unshift(p.id);localStorage.setItem(RV,JSON.stringify(r.slice(0,10)))}catch(_){}drawRv();
+ $('qvBody').innerHTML=`<div class="qvi"><div class="im"><img src="${img(p.im)}" alt="${esc(p.name)}" width="500" height="500"></div><div class="qvb"><h3 id="qvT">${esc(p.name)}</h3><div class="no">${esc(c.name)} · 상품코드 ${esc(p.code)}</div><table><thead><tr><th>정상가</th><th>판매가</th><th>할인</th></tr></thead><tbody><tr><td>${p.orig>p.price?`<s>${won(p.orig)}</s>`:'-'}</td><td class="p">${won(p.price)}</td><td>${off(p)?off(p)+'%':'-'}</td></tr></tbody></table><ul class="nt">${p.ship?`<li><b>${esc(p.ship)}</b> 상품이에요.</li>`:''}<li>주문·결제는 제휴 꽃배달 쇼핑몰(flowerbiz) 상세페이지에서 안전하게 진행돼요.</li><li>배송 가능 지역·시간, 추가 배송비는 상세페이지에서 확인하세요.</li><li>${isW?'리본 문구는 주문서에 적어 주세요. <a href="#helper" data-closeqv style="color:var(--c2);font-weight:700">경조사어 도우미</a>':'생화·식물은 계절과 지역에 따라 소재가 일부 달라질 수 있어요.'}</li></ul><div class="bt"><a class="o" href="${pURL(p.id)}" target="_blank" rel="noopener">바로구매하기 ↗</a><a class="c" href="tel:07077051310">전화주문</a></div></div></div>`;
+ qv.classList.add('on');dim.classList.add('on');$('qvX').focus()}
+const closeQv=()=>{qv.classList.remove('on');dim.classList.remove('on');lastFocus&&lastFocus.focus&&lastFocus.focus()};
+document.addEventListener('click',e=>{const a=e.target.closest('.pd,.feat,.rv a');if(a&&a.dataset.pid&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();openQv(ALL.find(p=>p.id===a.dataset.pid))}if(e.target.closest('[data-closeqv]'))closeQv()});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('feat'))openQv(ALL.find(p=>p.id===e.target.dataset.pid));if(e.key==='Escape'){closeQv();mega.classList.remove('on')}});
+$('qvX').onclick=closeQv;dim.onclick=closeQv;drawRv();
+
+/* 맨 위로, 토스트, 즐겨찾기 */
+const tt=$('toTop');tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('qTop').onclick=e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'})};
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2800)}
+$('favBtn').onclick=()=>{const mac=/Mac|iPhone|iPad/.test(navigator.platform);const mob=/Android|iPhone|iPad/.test(navigator.userAgent);toast(mob?'브라우저 메뉴에서 ☆(북마크) 또는 홈 화면에 추가를 눌러 주세요':`${mac?'⌘':'Ctrl'} + D 를 누르면 즐겨찾기에 추가돼요`)};
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+<script src="a2hs.js"></script>
+</body>
+</html>
