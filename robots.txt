@@ -20,4 +20,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://coral.gachiflower.kro.kr/sitemap.xml
+Sitemap: https://coral.gachiflower.com/sitemap.xml
